@@ -4,8 +4,8 @@
 import Player from "./Player";
 
 export default class FlashPlayer extends Player {
-    constructor(url) {
-        super(url);
+    constructor(url, query) {
+        super(url, query);
     }
 
     dependencies() {
@@ -29,6 +29,12 @@ export default class FlashPlayer extends Player {
         player.style.width = "100%";
         player.style.height = "100%";
         document.body.appendChild(player);
-        player.ruffle().load(this.url);
+
+        let base = "";
+        let lastSlashIndex = this.url.lastIndexOf("/");
+        if (lastSlashIndex > -1) {
+            base = this.url.substring(0, lastSlashIndex);
+        }
+        player.ruffle().load({url: this.url, base});
     }
 }

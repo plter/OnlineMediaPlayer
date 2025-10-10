@@ -41,7 +41,7 @@ do {
     } else if (lowerUrl.endsWith(".mp4")) {
         new MP4Player(url);
     } else if (lowerUrl.endsWith(".swf")) {
-        new FlashPlayer(url);
+        new FlashPlayer(url, query);
     } else if (lowerUrl.endsWith(".m3u8")) {
         new HLSPlayer(url);
     } else if (lowerUrl.endsWith(".flv")) {

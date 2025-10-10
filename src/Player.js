@@ -4,8 +4,9 @@
 
 export default class Player {
 
-    constructor(url) {
+    constructor(url, query) {
         this._url = url;
+        this._query = query;
 
         // Load dependencies and play
         (async () => {
@@ -39,6 +40,14 @@ export default class Player {
      */
     get url() {
         return this._url;
+    }
+
+    /**
+     *
+     * @return {any}
+     */
+    get query() {
+        return this._query;
     }
 
     /**

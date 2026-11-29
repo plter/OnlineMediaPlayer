@@ -1,5 +1,7 @@
 # OnlineMediaPlayer
 
+![OnlineMediaPlayer 封面](assets/cover.svg)
+
 一个纯前端、零后端的在线媒体播放器。通过 URL 参数传入媒体地址，自动根据文件扩展名选择合适的播放器并播放。
 
 ## 功能特性
